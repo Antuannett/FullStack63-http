@@ -1,0 +1,19 @@
+{
+  "name": "05-http-hw",
+  "version": "1.0.0",
+  "scripts": {
+    "dev-text": "nodemon http-text.js"
+  },
+  "keywords": [],
+  "author": "Adelina",
+  "license": "ISC",
+  "description": "node.js http server",
+  "type": "module",
+  "dependencies": {
+    "cross-env": "^10.1.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14"
+  }
+}
